@@ -1,5 +1,23 @@
 # Changelog
 
+### v1.20.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [5ebfa92](https://github.com/zerocluster/cluster/commit/5ebfa92); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename cluster id parameter to namespace (● [5a8d1e0](https://github.com/zerocluster/cluster/commit/5a8d1e0); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [527d410](https://github.com/zerocluster/cluster/commit/527d410), [90e5788](https://github.com/zerocluster/cluster/commit/90e5788); 👬 zdm)
+
+- docs: update docs (● [eae971e](https://github.com/zerocluster/cluster/commit/eae971e); 👬 zdm)
+
+Compare with the previous release: [v1.19.16...v1.20.0](https://github.com/zerocluster/cluster/compare/v1.19.16...v1.20.0)
+
 ### v1.19.16 (2026-12-04)
 
 **Other changes**:
