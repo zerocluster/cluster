@@ -14,4 +14,4 @@ components:
     enabled: false
 
   env:
-    name: cluster
+    appName: cluster
