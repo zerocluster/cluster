@@ -4,7 +4,7 @@ methods:
   publish:
     title: Publish event
     params:
-      - name: cluster_id
+      - name: namespace
         required: true
         schema: { type: string }
       - name: event
