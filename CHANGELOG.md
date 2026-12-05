@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.21.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: enable cluster client (● [731c699](https://github.com/zerocluster/cluster/commit/731c699); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [ff8e326](https://github.com/zerocluster/cluster/commit/ff8e326); 👬 zdm)
+
+Compare with the previous release: [v1.20.0...v1.21.0](https://github.com/zerocluster/cluster/compare/v1.20.0...v1.21.0)
+
 ### v1.20.0 (2026-12-05)
 
 **New features**:
