@@ -1,5 +1,25 @@
 # Changelog
 
+### v1.21.1 (2026-12-08)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix cluster events forwarding (● [6ec89fd](https://github.com/zerocluster/cluster/commit/6ec89fd), [150e479](https://github.com/zerocluster/cluster/commit/150e479), [cd62099](https://github.com/zerocluster/cluster/commit/cd62099), [8c887f5](https://github.com/zerocluster/cluster/commit/8c887f5); 👬 zdm)
+
+- \[PATCH] fix: remove namespace from forward events (● [b109c5f](https://github.com/zerocluster/cluster/commit/b109c5f); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename event publishing API to forward (● [2c99946](https://github.com/zerocluster/cluster/commit/2c99946); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [2be2c26](https://github.com/zerocluster/cluster/commit/2be2c26), [176fe24](https://github.com/zerocluster/cluster/commit/176fe24), [e72bf6e](https://github.com/zerocluster/cluster/commit/e72bf6e), [2969721](https://github.com/zerocluster/cluster/commit/2969721); 👬 zdm)
+
+- docs: update docs (● [a7d3010](https://github.com/zerocluster/cluster/commit/a7d3010); 👬 zdm)
+
+Compare with the previous release: [v1.21.0...v1.21.1](https://github.com/zerocluster/cluster/compare/v1.21.0...v1.21.1)
+
 ### v1.21.0 (2026-12-05)
 
 **New features**:
