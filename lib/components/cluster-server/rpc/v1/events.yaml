@@ -1,8 +1,8 @@
 title: Cluster events
 
 methods:
-  publish:
-    title: Publish event
+  forward:
+    title: Forward event
     params:
       - name: namespace
         required: true
