@@ -4,9 +4,6 @@ methods:
   forward:
     title: Forward event
     params:
-      - name: namespace
-        required: true
-        schema: { type: string }
       - name: event
         required: true
         schema:
