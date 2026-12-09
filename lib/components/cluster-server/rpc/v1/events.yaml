@@ -7,13 +7,18 @@ methods:
   forward:
     title: Forward event
     params:
-      - name: event
+      - name: options
         required: true
         schema:
           type: object
           properties:
             name: { type: string }
             data: { type: string }
-            users: { type: ["null", string, array] }
+            users:
+              anyOf:
+                - type: "null"
+                - type: array
+                  items: { type: [number, string] }
+            includePublisher: { type: boolean }
           additionalProperties: false
           required: [name]
