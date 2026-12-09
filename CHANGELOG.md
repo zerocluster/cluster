@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.21.2 (2026-12-09)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix cluster events forwarding (● [2439381](https://github.com/zerocluster/cluster/commit/2439381), [c39b6b2](https://github.com/zerocluster/cluster/commit/c39b6b2); 👬 zdm)
+
+- \[PATCH] fix: replace forward event name startsWith with pattern (● [864cac0](https://github.com/zerocluster/cluster/commit/864cac0); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [e0676bb](https://github.com/zerocluster/cluster/commit/e0676bb); 👬 zdm)
+
+- docs: update (● [bb1654d](https://github.com/zerocluster/cluster/commit/bb1654d), [56a4c0c](https://github.com/zerocluster/cluster/commit/56a4c0c); 👬 zdm)
+
+Compare with the previous release: [v1.21.1...v1.21.2](https://github.com/zerocluster/cluster/compare/v1.21.1...v1.21.2)
+
 ### v1.21.1 (2026-12-08)
 
 **Bug fixes**:
