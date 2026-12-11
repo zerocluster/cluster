@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.21.5 (2026-12-11)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [5b64903](https://github.com/zerocluster/cluster/commit/5b64903); 👬 zdm)
+
+Compare with the previous release: [v1.21.4...v1.21.5](https://github.com/zerocluster/cluster/compare/v1.21.4...v1.21.5)
+
 ### v1.21.4 (2026-12-11)
 
 **Other changes**:
