@@ -1,14 +1,14 @@
 dependencies:
   - "@corejslib/app"
 
-services:
-  main:
+environments:
+  default:
     components:
       cluster: true
       clusterServer: true
       rpc: true
 
-defaultService: main
+defaultEnvironmentName: default
 
 components:
   env:
