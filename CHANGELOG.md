@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.21.7 (2026-12-12)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app services to environments (● [2a71e26](https://github.com/zerocluster/cluster/commit/2a71e26); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [cb2604a](https://github.com/zerocluster/cluster/commit/cb2604a); 👬 zdm)
+
+Compare with the previous release: [v1.21.6...v1.21.7](https://github.com/zerocluster/cluster/compare/v1.21.6...v1.21.7)
+
 ### v1.21.6 (2026-12-11)
 
 **Other changes**:
