@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.21.8 (2026-12-13)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [844f6e9](https://github.com/zerocluster/cluster/commit/844f6e9); 👬 zdm)
+
+Compare with the previous release: [v1.21.7...v1.21.8](https://github.com/zerocluster/cluster/compare/v1.21.7...v1.21.8)
+
 ### v1.21.7 (2026-12-12)
 
 **Code refactoring**:
