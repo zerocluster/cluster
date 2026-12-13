@@ -3,10 +3,12 @@ dependencies:
 
 environments:
   default:
-    components:
+    requiredComponents:
       cluster: true
       clusterServer: true
       rpc: true
+
+    components: ~
 
 defaultEnvironmentName: default
 
