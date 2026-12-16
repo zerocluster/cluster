@@ -1,5 +1,19 @@
 # Changelog
 
+### v1.22.0 (2026-12-16)
+
+**New features**:
+
+- \[MINOR] feat: add service metadata (● [43efbc6](https://github.com/zerocluster/cluster/commit/43efbc6); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [0667a2c](https://github.com/zerocluster/cluster/commit/0667a2c); 👬 zdm)
+
+- docs: update docs (● [c325003](https://github.com/zerocluster/cluster/commit/c325003); 👬 zdm)
+
+Compare with the previous release: [v1.21.13...v1.22.0](https://github.com/zerocluster/cluster/compare/v1.21.13...v1.22.0)
+
 ### v1.21.13 (2026-12-14)
 
 **Other changes**:
