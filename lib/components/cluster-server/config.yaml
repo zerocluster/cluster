@@ -1,7 +1,6 @@
 dependencies:
   - rpc
 
-optionalDependencies:
-  - nginxUpstream
+optionalDependencies: ~
 
 config: ~

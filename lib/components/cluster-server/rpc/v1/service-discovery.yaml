@@ -27,10 +27,23 @@ methods:
                     anyOf:
                       - { type: string, format: root-path }
                       - { type: string, format: absolute-path }
+                  metadata:
+                    type: object
+                    propertyNames: { type: string, format: kebab-case }
+                    additionalProperties:
+                      type: object
+                      properties:
+                        version: { type: integer }
+                        data: { type: string }
+                      additionalProperties: false
+                      required: [version]
                 additionalProperties: false
-                required: [port, pathname]
+                required: [port, pathname, metadata]
           additionalProperties: false
           required: [version, appName, services]
+
+  get-update:
+    title: Get update
 
   get-services:
     title: Get services
@@ -39,6 +52,18 @@ methods:
         schema:
           type: object
           properties:
+            appName: { type: string, format: kebab-case }
+            serviceName: { type: string, format: kebab-case }
+          additionalProperties: false
+
+  get-metadata:
+    title: Get metadata
+    params:
+      - name: options
+        schema:
+          type: object
+          properties:
+            metadataName: { type: string, format: kebab-case }
             appName: { type: string, format: kebab-case }
             serviceName: { type: string, format: kebab-case }
           additionalProperties: false
