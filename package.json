@@ -1,6 +1,6 @@
 {
     "name": "@zerocluster/cluster",
-    "version": "1.22.7",
+    "version": "1.22.8",
     "private": true,
     "description": "Cluster service",
     "keywords": [
